@@ -1,103 +1,80 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="text-center py-10">
+      <h1 className="text-sm font-bold mb-6">
+        Hey There! Welcome to{" "}
+        <span className="hover:text-blue-300 transition duration-300 ease-in-out">
+          Rick
+        </span>{" "}
+        and <span className="hover:text-yellow-300 transition duration-300 ease-in-out">Morty</span> Wiki
+      </h1>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+        <Link
+          href="/characters"
+          className="bg-blue-300 text-black p-6 rounded-md hover:bg-blue-400 hover:-translate-y-1 transition duration-300 ease-in-out"
+        >
+          <h2 className="text-sm font-semibold">Characters</h2>
+          <p>Meet all the characters</p>
+        </Link>
+        <Link
+          href="/episodes"
+          className="bg-white text-black p-6 rounded-md hover:bg-gray-200 hover:-translate-y-1 transition duration-300 ease-in-out"
+        >
+          <h2 className="text-sm font-semibold">Episodes</h2>
+          <p>Watch all the episodes</p>
+        </Link>
+        <Link
+          href="/locations"
+          className="bg-yellow-200 text-black p-6 rounded-md hover:bg-yellow-300 hover:-translate-y-1 transition duration-300 ease-in-out"
+        >
+          <h2 className="text-sm font-semibold">Locations</h2>
+          <p>Discover all the Locations</p>
+        </Link>
+      </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      <div className="flex flex-col md:flex-row justify-center items-center gap-6">
+        <div className="bg-white text-sm rounded-md text-black p-[10px] md:w-1/2 mt-6">
+          <div className="flex justify-start">
+            <span className="font-bold text-sm">
+              What is the story of Rick and Morty?
+            </span>{" "}
+          </div>
+          <div className="text-justify mt-4">
+            Rick and Morty follows the adventures of drunk scientist Rick and
+            his cowardly grandson, Morty. The series follows a procedural
+            formula, in which weekly episodes tell isolated stories, with one or
+            two connections throughout the seasons, but focused on weekly
+            situations through time and space. The show was created in 2013 by
+            Dan Harmon, known for creating the sitcom Community, and Justin
+            Roiland, an actor known for voicing Count Lemongrab in Adventure
+            Time. Rick and Morty was created shortly after Harmon was fired from
+            his position as showrunner for Community during the fourth season in
+            2012 due to bad behavior on the set of the series.
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        <div className="bg-white text-sm rounded-md text-black p-[10px] md:w-1/2 mt-6">
+          <div className="flex justify-start">
+            <span className="font-bold text-sm">
+              Who are the characters and cast of Rick and Morty?
+            </span>{" "}
+          </div>
+          <div className="text-justify mt-4">
+            Even though it introduces new faces every week, Rick and Morty
+            focuses on the two main characters (as the name suggests), as well
+            as their family. Rick is a brilliant scientist and highly skilled
+            inventor, but lost in drink and disillusionment. Morty, on the other
+            hand, is an ordinary boy, perhaps even a little slow for his age,
+            who always finds himself dragged into his grandfather's messes. Both
+            are played by Justin Roiland in English. In addition to them, other
+            recurring characters are Summer (Spencer Grammer), Morty's snobby
+            sister; Beth (Sarah Chalke), Rick's daughter and Morty's mother; and
+            Jerry (Chris Parnell), Morty's clumsy father — much to Rick's
+            dismay, who doesn't like his son-in-law very much.
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
